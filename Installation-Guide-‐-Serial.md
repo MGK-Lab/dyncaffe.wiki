@@ -26,7 +26,7 @@ C:\dyncaffe\
 
 ## 2. Install Miniconda
 
-Dynamic CA-ffe uses a Python environment managed by **Conda**.
+Dynamic CA-ffé uses a Python environment managed by **Conda**.
 
 1. Download **[Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/install#windows-installation)**.
 
@@ -54,3 +54,13 @@ conda activate dyncaffe
 ```
 
 Once activated, the environment is ready to run the model.
+
+## 5. Run a test
+
+To verify that the installation was successful, run the following test example:
+
+```bash
+python run_caffe_serial.py
+```
+
+Each time you want to use Dynamic CA-ffé, simply activate the environment. Then you can go ahead and run your created model.
