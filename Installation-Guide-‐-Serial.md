@@ -28,7 +28,7 @@ C:\dyncaffe\
 
 Dynamic CA-ffe uses a Python environment managed by **Conda**.
 
-1. Download **[Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/install)**.
+1. Download **[Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/install#windows-installation)**.
 
 2. Run the installer and follow the default installation steps.
 
