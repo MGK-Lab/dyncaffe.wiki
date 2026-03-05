@@ -1,0 +1,56 @@
+This page explains how to install and run the serial version of **Dynamic CA-ffé** on your system.  
+Two installation methods are provided depending on your operating system.
+
+- [Windows Installation](#windows-installation)
+- [Linux Installation](#linux-installation)
+
+---
+
+# Windows Installation
+
+Follow the steps below on Windows.
+
+## 1. Download the Repository
+
+1. Go to the main GitHub repository.
+2. Click **Code → Download ZIP**.
+3. Extract the ZIP file to a directory on your computer.
+
+For example:
+
+```bash
+C:\dyncaffe\
+```
+
+---
+
+## 2. Install Miniconda
+
+Dynamic CA-ffe uses a Python environment managed by **Conda**.
+
+1. Download **[Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/install)**.
+
+2. Run the installer and follow the default installation steps.
+
+3. After installation, open **Anaconda Prompt**.
+
+---
+
+## 3. Create the Python Environment
+
+Navigate to the folder containing the repository and create the environment using the provided YML file.
+
+```bash
+cd C:\dyncaffe
+conda env create -f dyncaffe_conda_env.yml
+```
+
+## 4. Activate the Environment
+
+Activate the environment before running the code.
+
+```bash
+conda activate dyncaffe
+```
+
+Once activated, the environment is ready to run the model.
