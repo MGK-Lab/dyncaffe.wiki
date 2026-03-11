@@ -22,7 +22,42 @@ For example:
 C:\dyncaffe\
 ```
 
-## 2. Install Miniconda
+## 2. Install Visual Studio Build Tools
+
+1. Go to the [Visual Studio downloads page](https://visualstudio.microsoft.com/downloads/) and download Visual Studio 2026 Insiders. This will give you a file named VisualStudioSetup.exe.
+
+2. Run VisualStudioSetup.exe and, in the installer, choose "Visual Studio Build Tools 2026". Keep all the default options selected.
+
+3. Once installed, open the "x64_x86 Cross Tools Command Prompt for VS" from the Start menu.
+
+4. Navigate to your dyncaffe folder and run the build script:
+
+```bash
+build_win.bat
+```
+
+5. If the build is successful, you should see output similar to:
+
+```bash
+/dll
+/implib:.\build\caffe_core_parallel.lib
+/out:.\build\caffe_core_parallel.dll
+.\build\caffe_core_parallel.obj
+Creating library .\build\caffe_core_parallel.lib and object .\build\caffe_core_parallel.exp
+```
+
+6. Your compiled library files will now be in the build/ folder:
+
+```bash
+build/
+   caffe_core_parallel.dll
+   caffe_core_parallel.lib
+   caffe_core_parallel.exp
+```
+
+These are the C++ compiled library files used at runtime.
+
+## 3. Install Miniconda
 
 Dynamic CA-ffé uses a Python environment managed by **Conda**.
 
@@ -33,7 +68,7 @@ Dynamic CA-ffé uses a Python environment managed by **Conda**.
 3. After installation, open **Anaconda Prompt**.
 
 
-## 3. Create the Python Environment
+## 4. Create the Python Environment
 
 Navigate to the folder containing the repository and create the environment using the provided YML file.
 
@@ -42,7 +77,7 @@ cd C:\dyncaffe
 conda env create -f dyncaffe_conda_env.yml
 ```
 
-## 4. Activate the Environment
+## 5. Activate the Environment
 
 Activate the environment before running the code.
 
@@ -52,12 +87,12 @@ conda activate dyncaffe
 
 Once activated, the environment is ready to run the model.
 
-## 5. Run a test
+## 6. Run a test
 
 To verify that the installation was successful, run the following test example:
 
 ```bash
-python run_caffe_serial.py
+python run_caffe_parallel.py
 ```
 
 Each time you want to use Dynamic CA-ffé, simply activate the environment. Then you can go ahead and run your created model.
