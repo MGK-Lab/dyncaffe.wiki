@@ -28,7 +28,7 @@ C:\dyncaffe\
 
 2. Run VisualStudioSetup.exe and, in the installer, choose "Visual Studio Build Tools 2026". Keep all the default options selected.
 
-3. Once installed, open the "x64_x86 Cross Tools Command Prompt for VS" from the Start menu.
+3. Once installed, open the "x64 Native Tools Command Prompt for VS" from the Start menu.
 
 4. Navigate to your dyncaffe folder and run the build script:
 
