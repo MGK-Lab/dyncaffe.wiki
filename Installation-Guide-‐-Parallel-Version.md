@@ -22,7 +22,7 @@ For example:
 C:\dyncaffe\
 ```
 
-## 2. Install Visual Studio Build Tools
+## 2. Install Visual Studio Build Tools & compile the code
 
 1. Go to the [Visual Studio downloads page](https://visualstudio.microsoft.com/downloads/) and download Visual Studio 2026 Insiders. This will give you a file named VisualStudioSetup.exe.
 
@@ -143,7 +143,7 @@ In the repository folder, create the environment from the provided YML file:
 conda env create -f dyncaffe_conda_env.yml
 ```
 
-## 4. Install C++ Dependencies
+## 4. Install C++ Dependencies & compile the code
 
 You need to have administrative access to install the package below
 
